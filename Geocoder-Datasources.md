@@ -18,7 +18,12 @@
 
 #### Points
 
-* Global http://download.geonames.org/export/zip/
+| global_postal_code_points |               |        |                     |              |               |             |                |
+|--------------------|---------------|--------|---------------------|--------------|---------------|-------------|----------------|
+| Coverage           | Geometry Type | Source | Original Source URL | Date Created | Date Modified | Modified By | Meta Data Wiki |
+|                    |               |        |                     |              |               |             |  (if needed)   |
+|Global                    |Point               |GeoNames        |http://download.geonames.org/export/zip/                     |              |               |             |                |
+
 
 ## Named places
 
