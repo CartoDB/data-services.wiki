@@ -2,13 +2,19 @@
 
 #### Polygons
 
-* Global http://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/
+##### [global_province_polygons](https://geocoding.cartodb.com/tables/global_province_polygons/)
+
+| Coverage           | Geometry Type | Source | Original Source URL | Date Created | Date Modified | Modified By | Meta Data Wiki |
+|--------------------|---------------|--------|---------------------|--------------|---------------|-------------|----------------|
+|Gobal                    |Polygon               |Natural Earth Data        |http://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/                     |              |               |             |                |
+|                    |               |        |                     |              |               |             |                |
+
 
 ## Postal codes
 
 #### Polygons
 
-##### global_postal_code_polygons 
+##### [global_postal_code_polygons](https://geocoding.cartodb.com/tables/global_postal_code_polygons/)
 
 
 | Coverage                    | Geometry Type | Source           | Original Source URL                                                                         | Date Created | Date Modified | Modified By | Meta Data Wiki |
@@ -19,7 +25,7 @@
 
 #### Points
 
-##### global_postal_code_points
+##### [global_postal_code_points](https://geocoding.cartodb.com/tables/global_postal_code_points/)
 
 | Coverage           | Geometry Type | Source | Original Source URL | Date Created | Date Modified | Modified By | Meta Data Wiki |
 |--------------------|---------------|--------|---------------------|--------------|---------------|-------------|----------------|
