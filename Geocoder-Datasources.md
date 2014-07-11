@@ -34,7 +34,13 @@
 
 ## Named places
 
-* Global http://download.geonames.org/export/dump/
+##### [global_cities_points](https://geocoding.cartodb.com/tables/global_cities_points/)
+
+| Coverage           | Geometry Type | Source | Original Source URL | Date Created | Date Modified | Modified By | Meta Data Wiki |
+|--------------------|---------------|--------|---------------------|--------------|---------------|-------------|----------------|
+|Global                    |Point               |GeoNames        |http://download.geonames.org/export/dump/                     |              |               |             |                |
+|                    |               |        |                     |              |               |             |                |
+
 
 ## IP Addresses
 
