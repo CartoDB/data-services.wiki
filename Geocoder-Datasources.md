@@ -14,7 +14,7 @@
 |                             |               |                  |                                                                                             |              |               |             |  (if needed)   |
 | USA                         | polygon       | US Census Bureau | http://www2.census.gov/geo/tiger/TIGER2013/ZCTA5/tl_2013_us_zcta510.zip                     |              |               |             |                |
 | Australia                   | polygon       | AUS Census       | http://www.abs.gov.au/AUSSTATS/abs@.nsf/DetailsPage/2033.0.55.0012011?OpenDocument          |              |               |             |                |
-| Australia                   | polygon       | CAN Forward      | http://www12.statcan.gc.ca/census-recensement/2011/geo/bound-limit/bound-limit-2011-eng.cfm |              |               |             |                |
+| Canada                   | polygon       | CAN Forward      | http://www12.statcan.gc.ca/census-recensement/2011/geo/bound-limit/bound-limit-2011-eng.cfm |              |               |             |                |
 
 #### Points
 
