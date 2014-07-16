@@ -34,7 +34,7 @@
 
 ## Named places
 
-##### [global_cities_points](https://geocoding.cartodb.com/tables/global_cities_points/)???
+##### [global_cities_points](https://geocoding.cartodb.com/tables/global_cities_points/)
 
 | Coverage           | Geometry Type | Source | Original Source URL | Date Created | Date Modified | Modified By | Meta Data Wiki |
 |--------------------|---------------|--------|---------------------|--------------|---------------|-------------|----------------|
@@ -44,10 +44,10 @@
 
 ## IP Addresses
 
-##### CartoDB Table Name ???
+##### [ip_address_locations](https://geocoding.cartodb.com/tables/ip_address_locations)
 
 | Coverage           | Geometry Type | Source | Original Source URL | Date Created | Date Modified | Modified By | Meta Data Wiki |
 |--------------------|---------------|--------|---------------------|--------------|---------------|-------------|----------------|
-|Global                    |?               |http://dev.maxmind.com/geoip/geoip2/geolite2/        |                     |              |               |             |                |
+|Global                    |point               |http://dev.maxmind.com/geoip/geoip2/geolite2/        |                     |              |               |             |                |
 |                    |               |        |                     |              |               |             |                |
 
