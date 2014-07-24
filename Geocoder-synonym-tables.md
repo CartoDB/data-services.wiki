@@ -57,6 +57,11 @@ SELECT
 FROM
     ne_admin0_v3
 
+-- add the country code column iso_3166_2 with a rank=999
+INSERT INTO admin1_synonyms(name, rank, woe_id, country_iso3)
+SELECT iso_3166_2, 999, woe_id, adm0_a3
+FROM ne_admin1_v3
+
 -- set all the data in the name field to lower case
 UPDATE admin0_synonyms SET name = lower(name)
 ```
