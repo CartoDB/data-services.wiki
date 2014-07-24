@@ -1,8 +1,19 @@
+## Admin0 (Countries)
+#### Polygons
+__Note:__ Table name is being changed to ne_admin1_v3 
+
+
+|-----------------|---------------|--------------------|-------------------------------------------------------------------------------------------------------------------|--------------|---------------|-------------|----------------|
+| Coverage        | Geometry Type | Source             | Original Source URL                                                                                               | Date Created | Date Modified | Modified By | Meta Data Wiki |
+|                 |               |                    |                                                                                                                   |              |               |             |  (if needed)   |
+| global          | polygon       | Natural Earth Data | http://www.naturalearthdata.com/http//www.naturalearthdata.com/download/10m/cultural/ne_10m_admin_0_countries.zip |              |               |             |                |
+
 ## Admin1 (States/Provinces)
 
 #### Polygons
 
 ##### [global_province_polygons](https://geocoding.cartodb.com/tables/global_province_polygons/)
+__Note:__ Table name is being changed to ne_admin1_v3 
 
 | Coverage           | Geometry Type | Source | Original Source URL | Date Created | Date Modified | Modified By | Meta Data Wiki |
 |--------------------|---------------|--------|---------------------|--------------|---------------|-------------|----------------|
