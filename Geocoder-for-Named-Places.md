@@ -1,32 +1,3 @@
-## Text array
-
-#### Usage
-
-```sql
-SELECT (geocode_namedplace(Array['Madrid', 'New York City', 'sunapee'])).*
-```
-
-#### Function
-
-```sql
-CREATE OR REPLACE FUNCTION geocode_namedplace(places text[])
-  RETURNS SETOF geocode_namedplace_v1 AS $$
-  DECLARE 
-    ret geocode_namedplace_v1%rowtype;
-  BEGIN
-  FOR ret IN WITH best AS (SELECT s AS q, (SELECT the_geom FROM global_cities_points_limited gp WHERE gp.lowername = lower(p.s) ORDER BY population DESC LIMIT 1) AS geom FROM (SELECT unnest(places) as s) p),
-        next AS (SELECT p.s AS q, (SELECT gp.the_geom FROM global_cities_points_limited gp, global_cities_alternates_limited ga WHERE lower(p.s) = ga.lowername AND ga.geoname_id = gp.geoname_id ORDER BY preferred DESC LIMIT 1) geom FROM (SELECT unnest(places) as s) p WHERE p.s NOT IN (SELECT q FROM best WHERE geom IS NOT NULL))
-        SELECT q, geom, TRUE AS success FROM best WHERE geom IS NOT NULL
-        UNION ALL
-        SELECT q, geom, CASE WHEN geom IS NULL THEN FALSE ELSE TRUE END AS success FROM next 
-    LOOP
-    RETURN NEXT ret;
-  END LOOP;
-  RETURN;
-END
-$$ LANGUAGE 'plpgsql' SECURITY DEFINER IMMUTABLE;
-```
-
 ## Text array, country name
 
 #### Usage
