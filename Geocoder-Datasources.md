@@ -1,5 +1,5 @@
 ## Admin0 (Countries)
-#### Polygons
+### Polygons
 __Note:__ Table name is being changed to ne_admin1_v3 
 
 
@@ -9,7 +9,7 @@ __Note:__ Table name is being changed to ne_admin1_v3
 
 ## Admin1 (States/Provinces)
 
-#### Polygons
+### Polygons
 
 ##### [global_province_polygons](https://geocoding.cartodb.com/tables/global_province_polygons/)
 __Note:__ Table name is being changed to ne_admin1_v3 
@@ -22,7 +22,7 @@ __Note:__ Table name is being changed to ne_admin1_v3
 
 ## Postal codes
 
-#### Polygons
+### Polygons
 
 ##### [global_postal_code_polygons](https://geocoding.cartodb.com/tables/global_postal_code_polygons/)
 
@@ -33,7 +33,7 @@ __Note:__ Table name is being changed to ne_admin1_v3
 | Australia                   | polygon       | AUS Census       | http://www.abs.gov.au/AUSSTATS/abs@.nsf/DetailsPage/2033.0.55.0012011?OpenDocument          |              |               |             |                |
 | Canada                   | polygon       | CAN Forward      | http://www12.statcan.gc.ca/census-recensement/2011/geo/bound-limit/bound-limit-2011-eng.cfm |              |               |             |                |
 
-#### Points
+### Points
 
 ##### [global_postal_code_points](https://geocoding.cartodb.com/tables/global_postal_code_points/)
 
