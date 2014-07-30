@@ -7,6 +7,12 @@ __Note:__ Table name is being changed to ne_admin1_v3
 |-----------------|---------------|--------------------|-------------------------------------------------------------------------------------------------------------------|--------------|---------------|-------------|----------------|
 | global          | polygon       | Natural Earth Data | http://www.naturalearthdata.com/http//www.naturalearthdata.com/download/10m/cultural/ne_10m_admin_0_countries.zip |              |               |             |                |
 
+
+#### Table Creation
+
+- table created by importing ne_10m_admin_0_countries.shp
+
+
 ## Admin1 (States/Provinces)
 
 ### Polygons
@@ -16,8 +22,12 @@ __Note:__ Table name is being changed to ne_admin1_v3
 
 | Coverage           | Geometry Type | Source | Original Source URL | Date Created | Date Modified | Modified By | Meta Data Wiki |
 |--------------------|---------------|--------|---------------------|--------------|---------------|-------------|----------------|
-|Gobal                    |Polygon               |Natural Earth Data        |http://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/                     |              |               |             |                |
+|Gobal                    |Polygon               |Natural Earth Data        |http://www.naturalearthdata.com/http//www.naturalearthdata.com/download/10m/cultural/ne_10m_admin_1_states_provinces.zip/                     |              |               |             |                |
 |                    |               |        |                     |              |               |             |                |
+
+#### Table Creation
+
+- table created by importing ne_10m_admin_1_states_provinces.shp
 
 
 ## Postal codes
@@ -33,6 +43,28 @@ __Note:__ Table name is being changed to ne_admin1_v3
 | Australia                   | polygon       | AUS Census       | http://www.abs.gov.au/AUSSTATS/abs@.nsf/DetailsPage/2033.0.55.0012011?OpenDocument          |              |               |             |                |
 | Canada                   | polygon       | CAN Forward      | http://www12.statcan.gc.ca/census-recensement/2011/geo/bound-limit/bound-limit-2011-eng.cfm |              |               |             |                |
 
+#### Table Creation
+
+- insert from US Census ZCTA data
+
+	```
+	INSERT INTO global_postal_code_polygons (the_geom, geoid10, mtfcc10, postal_code_num, zcta5ce10,  postal_code, the_geom_webmercator iso3) 
+	SELECT the_geom, ZCTA5CE10, MTFCC10, ZCTA5CE10, ZCTA5CE10, ZCTA5CE10, the_geom_webmercator, 'USA'  
+	FROM tl_2013_us_zcta510
+	```
+- insert from AUS
+
+  ```
+  -- to do: sql code here
+  ```
+  
+- insert from CAN
+
+  ```
+  -- to do: sql code here
+  ```
+
+
 ### Points
 
 ##### [global_postal_code_points](https://geocoding.cartodb.com/tables/global_postal_code_points/)
@@ -41,6 +73,9 @@ __Note:__ Table name is being changed to ne_admin1_v3
 |--------------------|---------------|--------|---------------------|--------------|---------------|-------------|----------------|
 |Global                    |Point               |GeoNames        |http://download.geonames.org/export/zip/                     |              |               |             |                |
 
+#### Table Creation
+
+- to do: description of importing data and sql
 
 ## Named places
 
@@ -51,6 +86,9 @@ __Note:__ Table name is being changed to ne_admin1_v3
 |Global                    |Point               |GeoNames        |http://download.geonames.org/export/dump/                     |              |               |             |                |
 |                    |               |        |                     |              |               |             |                |
 
+#### Table Creation
+
+- to do: description of importing data and sql
 
 ## IP Addresses
 
@@ -61,3 +99,7 @@ __Note:__ Table name is being changed to ne_admin1_v3
 |Global                    |point               |http://dev.maxmind.com/geoip/geoip2/geolite2/        |                     |              |               |             |                |
 |                    |               |        |                     |              |               |             |                |
 
+
+#### Table Creation
+
+- to do: description of importing data and sql
