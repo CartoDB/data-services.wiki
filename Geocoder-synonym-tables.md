@@ -69,9 +69,10 @@ UPDATE admin1_synonyms SET name = lower(name)
 
 __To-Do:__
 
-- delete rows that share name but differ in rank
+- delete rows that share same name but differ in rank.
 - check other columns to see if they’re worth importing into table
-- the column iso3 doesn't exist in the updated / version 3 of ne_10m_admin1 data. Believe it was changed to adm0_a3 but we should double check this.
+  - `abbrev` seems like a worthy candidate
+- the column `iso3` doesn't exist in the updated / version 3 of ne_10m_admin1 data. Believe it was changed to `adm0_a3` but we should double check this. _Note:_ This is not a province synonym. We are using it for the `country_iso3` column data so that each province synonym has a corresponding 3 letter country code.
 
 ## Template_For_Additional_Table_Name
 
