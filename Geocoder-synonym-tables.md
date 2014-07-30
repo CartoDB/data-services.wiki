@@ -1,11 +1,13 @@
 Geocoder Synonym Tables
 =======================
-Documentation for creation of synonym tables.
+Documentation for the creation of the geocoder synonym tables.
 
 ## Admin0_synonyms
 For use with the admin0_geocoder.
 
 __data sourced from__
+
+(see the wiki page: [Geocoder Data Sources #admin0-countries](https://github.com/CartoDB/data-services/wiki/Geocoder-Datasources#admin0-countries))
 
 - natural earth data: ne_10m_admin_0_countries (version 3.0) which is currently stored in Geocoding.CartoDB as ne_admin0_v3
 
@@ -38,6 +40,8 @@ __To-Do:__
 ## Admin1_synonyms
 
 __data sourced from__
+
+(see the wiki page: [Geocoder Data Sources #admin1-statesprovinces](https://github.com/CartoDB/data-services/wiki/Geocoder-Datasources#admin1-statesprovinces))
 
 - natural earth data: ne_10m_admin_1_states_provinces (version 3.0) which is currently stored in Geocoding.CartoDB as ne_admin1_v3
 
@@ -73,6 +77,26 @@ __To-Do:__
 - check other columns to see if they’re worth importing into table
   - `abbrev` seems like a worthy candidate
 - the column `iso3` doesn't exist in the updated / version 3 of ne_10m_admin1 data. Believe it was changed to `adm0_a3` but we should double check this. _Note:_ This is not a province synonym. We are using it for the `country_iso3` column data so that each province synonym has a corresponding 3 letter country code.
+
+## Global Postal Code Synonyms
+
+__data sourced from:__
+
+(see the wiki page: [Geocoder Data Sources #postal-codes](https://github.com/CartoDB/data-services/wiki/Geocoder-Datasources#postal-codes))
+
+- United States Census: Tiger Line Shapefiles.
+- Australian Bureua of Statistics.
+- Statistics of Canada.
+
+__Process:__
+
+```
+-- SQL code here
+```
+
+__To-Do:__
+
+- a b c
 
 ## Template_For_Additional_Table_Name
 
