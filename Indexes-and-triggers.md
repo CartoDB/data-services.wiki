@@ -3,8 +3,8 @@
 ### Synonym names 
 
 ```sql
-CREATE INDEX idx_admin0_synonyms_name ON admin0_synonyms (name);
-CREATE INDEX idx_admin1_synonyms_name ON admin1_synonyms (name);
+CREATE INDEX idx_admin0_synonyms_name_ ON admin0_synonyms (name_);
+CREATE INDEX idx_admin1_synonyms_name_ ON admin1_synonyms (name_);
 ```
 
 ### admin0 & admin1 identifier
