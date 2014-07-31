@@ -28,6 +28,8 @@ FROM
     ne_admin0_v3
 ```
 
+**name_** column is automatically filled by a [trigger on **name**](https://github.com/CartoDB/data-services/wiki/Indexes-and-triggers#triggers). You never need to fill any value into **name_** manually.
+
 __To-Do:__
 
 - delete rows that share name but differ in rank
@@ -64,6 +66,7 @@ SELECT iso_3166_2, 999, woe_id, adm0_a3
 FROM ne_admin1_v3
 ```
 
+**name_** column is automatically filled by a [trigger on **name**](https://github.com/CartoDB/data-services/wiki/Indexes-and-triggers#triggers). You never need to fill any value into **name_** manually.
 
 __To-Do:__
 
