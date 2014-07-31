@@ -14,8 +14,9 @@ For use with the admin0_geocoder.
 ```
 ---- ADMIN0_SYNONYMS ---
 -- insert data from ne_admin_0 into admin0_synonyms
+-- the name column from ne_10m_countries is assigned a rank of 0
 INSERT INTO admin0_synonyms (name, rank, adm0_a3)
-    SELECT name, 0, woe_id, adm0_a3 
+    SELECT name, 0, adm0_a3 
     FROM ne_admin0_v3
 
 -- separate data from the name_alt column from ne_admin0_v3 using `|` as a delimiter 
