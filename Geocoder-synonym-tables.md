@@ -85,8 +85,7 @@ __notes:__
 
 ### To Do
 - delete rows that share name but differ in rank
-- check other columns to see if they’re worth importing into table
-- the column iso3 doesn't exist in the updated / version 3 of ne_10m_admin1 data. Believe it was changed to adm0_a3 but we should double 
+- delete rows where name is null
 
 ## Admin1_synonyms
 
