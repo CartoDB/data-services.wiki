@@ -21,6 +21,10 @@ CREATE TRIGGER admin0_synonyms_name_update
 BEFORE INSERT OR UPDATE OF name ON admin0_synonyms 
   FOR EACH ROW EXECUTE PROCEDURE alpha_numeric_identifiers()
 
+CREATE TRIGGER admin1_synonyms_name_update
+BEFORE INSERT OR UPDATE OF name ON admin1_synonyms 
+  FOR EACH ROW EXECUTE PROCEDURE alpha_numeric_identifiers()
+
 CREATE FUNCTION alpha_numeric_identifiers() RETURNS trigger AS $alpha_numeric_identifiers$
     BEGIN
         NEW.name_ := lower(regexp_replace(NEW.name, '[^a-zA-Z]', '', 'g'));
