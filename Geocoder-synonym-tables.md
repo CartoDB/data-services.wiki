@@ -12,16 +12,52 @@ For use with the admin0_geocoder.
 
 ### Process
 ```
+---- ADMIN0_SYNONYMS ---
 -- insert data from ne_admin_0 into admin0_synonyms
-INSERT INTO admin0_synonyms (name, rank, country_iso3, adm0_a3)
-    SELECT name, 0, woe_id, adm0_a3, adm0_a3 
+INSERT INTO admin0_synonyms (name, rank, adm0_a3)
+    SELECT name, 0, woe_id, adm0_a3 
     FROM ne_admin0_v3
 
--- separate data from the name_alt column from ne_admin0_v3 using `|` as a delimiter and insert into admin0_synonyms as new rows with a rank=1
-INSERT INTO admin0_synonyms (name, rank, woe_id, country_iso3) 
+-- separate data from the name_alt column from ne_admin0_v3 using `|` as a delimiter 
+-- and insert into admin1_synonyms as new rows with a rank=1
+INSERT INTO admin0_synonyms (name, rank, adm0_a3) 
 SELECT 
-    regexp_split_to_table(ne_admin0_v3.name_alt, E'\\|' ) AS name,
-    1, woe_id, adm0_a3
+    regexp_split_to_table(ne_admin0_v3.name_alt, E'\\|' ) AS name, 1, adm0_a3
+FROM
+    ne_admin0_v3
+
+-- insert ad0_a3  codes as synonyms with a rank = 3
+INSERT INTO admin0_synonyms (name, rank, adm0_a3) 
+SELECT 
+    adm0_a3, 3,  adm0_a3
+FROM
+    ne_admin0_v3  
+
+-- insert abbrv as name with a rank = 4
+INSERT INTO admin0_synonyms (name, rank,  adm0_a3) 
+SELECT 
+    abbrev, 4, adm0_a3
+FROM
+    ne_admin0_v3
+
+-- insert formal_en as name with a rank = 5
+INSERT INTO admin0_synonyms (name, rank,  adm0_a3) 
+SELECT 
+    formal_en, 5, adm0_a3
+FROM
+    ne_admin0_v3
+
+-- insert brk_name as name with a rank = 6
+INSERT INTO admin0_synonyms (name, rank,  adm0_a3) 
+SELECT 
+    brk_name, 6, adm0_a3
+FROM
+    ne_admin0_v3
+
+-- insert formal_fr as name with a rank = 7
+INSERT INTO admin0_synonyms (name, rank,  adm0_a3) 
+SELECT 
+    formal_fr, 7, adm0_a3
 FROM
     ne_admin0_v3
 ```
@@ -41,7 +77,10 @@ FROM
 | 6           | natural earth 10m countries | brk_name      | ?                    |
 | 7           | natural earth 10m countries | formal_fr     | formal french        |
 
-__note:__ The ranks are somewhat arbitrarily organized and should be modified later based on our users use of the geocoder (will users more commonly geocode an adm0_a3 or abbreviation?) I also forgot to assign a `rank` of 2 to a synonym.
+__notes:__ 
+
+- The ranks are somewhat arbitrarily organized and should be modified later based on our users use of the geocoder (will users more commonly geocode an adm0_a3 or abbreviation?) 
+- I also forgot to assign a `rank` of `2` to a synonym.
 
 ### To Do
 - delete rows that share name but differ in rank
