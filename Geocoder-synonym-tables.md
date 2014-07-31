@@ -61,6 +61,24 @@ SELECT
     formal_fr, 7, adm0_a3
 FROM
     ne_admin0_v3
+
+-- remove all cases where name is NULL
+DELETE FROM admin0_synonyms WHERE name IS NULL
+
+-- remove all cases where a name is duplicated with a higher rank
+DELETE FROM admin0_synonyms 
+    WHERE cartodb_id IN (
+        SELECT 
+            cartodb_id 
+        FROM 
+            admin0_synonyms a 
+        WHERE 
+            0 < (
+                SELECT count(*) 
+                FROM admin0_synonyms 
+                WHERE name_ = a.name_ 
+                  AND adm0_a3 = a.adm0_a3 
+                  AND rank < a.rank))
 ```
 
 **name_** column is automatically filled by a [trigger on **name**](https://github.com/CartoDB/data-services/wiki/Indexes-and-triggers#triggers). You never need to fill any value into **name_** manually.
