@@ -101,10 +101,6 @@ __notes:__
 - The ranks are somewhat arbitrarily organized and should be modified later based on our users use of the geocoder (will users more commonly geocode an adm0_a3 or abbreviation?) 
 - I also forgot to assign a `rank` of `2` to a synonym.
 
-### To Do
-- delete rows that share name but differ in rank
-- delete rows where name is null
-
 ## Admin1_synonyms
 
 ### Data Source
