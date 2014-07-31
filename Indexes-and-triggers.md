@@ -1,0 +1,30 @@
+# Indexes
+
+### admin0 synonym names 
+
+```sql
+CREATE INDEX idx_admin0_synonyms_name ON admin0_synonyms (name)
+```
+
+### ne_admin0_v3
+
+```sql
+create index idx_ne_admin0_v3_a3 on ne_admin0_v3 (adm0_a3)
+```
+
+# Triggers
+
+trigger used to automatically populate name_ column in synonym tables
+
+```sql
+CREATE TRIGGER admin0_synonyms_name_update
+BEFORE INSERT OR UPDATE OF name ON admin0_synonyms 
+  FOR EACH ROW EXECUTE PROCEDURE alpha_numeric_identifiers()
+
+CREATE FUNCTION alpha_numeric_identifiers() RETURNS trigger AS $alpha_numeric_identifiers$
+    BEGIN
+        NEW.name_ := lower(regexp_replace(NEW.name, '[^a-zA-Z]', '', 'g'));
+        RETURN NEW;
+    END;
+$alpha_numeric_identifiers$ LANGUAGE plpgsql;
+```
