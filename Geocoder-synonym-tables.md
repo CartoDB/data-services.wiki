@@ -69,7 +69,7 @@ FROM
 
 | rank number | origin data                 | origin column | description          |
 |-------------|-----------------------------|---------------|----------------------|
-| 0           | natural earth 10m countries | name          | most common name     |
+| 0           | natural earth 10m countries | name          | literal name     |
 | 1           | natural earth 10m countries | name_alt      | alternate name       |
 | 2           |                             |               |                      |
 | 3           | natural earth 10m countries | adm0_a3       | 3 digit country code |
