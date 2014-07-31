@@ -1,10 +1,12 @@
 # Indexes
 
-### Synonym names 
+### Synonyms tables 
 
 ```sql
 CREATE INDEX idx_admin0_synonyms_name_ ON admin0_synonyms (name_);
+CREATE INDEX idx_admin0_synonyms_rank ON admin0_synonyms (rank);
 CREATE INDEX idx_admin1_synonyms_name_ ON admin1_synonyms (name_);
+CREATE INDEX idx_admin1_synonyms_rank ON admin1_synonyms (rank);
 ```
 
 ### admin0 & admin1 identifier
