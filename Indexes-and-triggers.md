@@ -1,12 +1,13 @@
 # Indexes
 
-### admin0 synonym names 
+### Synonym names 
 
 ```sql
-CREATE INDEX idx_admin0_synonyms_name ON admin0_synonyms (name)
+CREATE INDEX idx_admin0_synonyms_name ON admin0_synonyms (name);
+CREATE INDEX idx_admin1_synonyms_name ON admin1_synonyms (name);
 ```
 
-### ne_admin0_v3
+### admin0 & admin1 identifier
 
 ```sql
 create index idx_ne_admin0_v3_a3 on ne_admin0_v3 (adm0_a3)
