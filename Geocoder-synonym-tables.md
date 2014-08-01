@@ -121,7 +121,7 @@ __notes:__
 ```
 -- insert data from ne_admin_1 into admin1_synonyms
 INSERT INTO admin1_synonyms (name, rank, adm0_a3, adm1_code)
-    SELECT name, 0,  adm0_a3 adm1_code
+    SELECT name, 0,  adm0_a3, adm1_code
     FROM ne_admin1_v3
 
 -- separate data from the name_alt column from ne_admin1_v3 using `|` as a delimiter and insert into admin1_synonyms as new rows with a rank=1
