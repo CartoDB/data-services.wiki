@@ -61,6 +61,13 @@ SELECT
     formal_fr, 7, adm0_a3
 FROM
     ne_admin0_v3
+    
+-- insert iso_a2 as name with a rank = 8    
+INSERT INTO admin0_synonyms (name, rank, adm0_a3)
+SELECT
+    iso_a2, 8, adm0_a3
+FROM
+    ne_admin0_v3
 
 -- remove all cases where name is NULL
 DELETE FROM admin0_synonyms WHERE name IS NULL
@@ -98,6 +105,7 @@ DELETE FROM admin0_synonyms
 
 __notes:__ 
 
+- The column `adm0_a3` will be used as a unique identifier.
 - The ranks are somewhat arbitrarily organized and should be modified later based on our users use of the geocoder (will users more commonly geocode an adm0_a3 or abbreviation?) 
 - I also forgot to assign a `rank` of `2` to a synonym.
 
