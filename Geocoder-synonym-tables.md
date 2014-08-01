@@ -132,25 +132,36 @@ SELECT
 FROM
     ne_admin1_v3
 
--- add the country code column iso_3166_2 with a rank=999
+-- add the abbrev as a rank = 2
 INSERT INTO admin1_synonyms(name, rank, adm0_a3, adm1_code )
 SELECT abbrev, 2, adm0_a3, adm1_code
 FROM ne_admin1_v3
 
--- add the postal code
+-- add the postal code as rank = 3
 INSERT INTO admin1_synonyms(name, rank, adm0_a3, adm1_code)
 SELECT postal, 3, adm0_a3, adm1_code
 FROM ne_admin1_v3
+
+-- add gn_name as rank = 4
+INSERT INTO admin1_synonyms(name, rank, adm0_a3, adm1_code)
+SELECT gn_name, 4, adm0_a3, adm1_code
+FROM ne_admin1_v3 
 ```
 
 **name_** column is automatically filled by a [trigger on **name**](https://github.com/CartoDB/data-services/wiki/Indexes-and-triggers#triggers). You never need to fill any value into **name_** manually.
+
+### Ranks
+
+__note:__
+
+- The `adm1_code` column is being used as a primary key.
 
 ### To Do
 
 - delete rows that share same name but differ in rank.
 - check other columns to see if they’re worth importing into table
   - `abbrev` seems like a worthy candidate
-- the column `iso3` doesn't exist in the updated / version 3 of ne_10m_admin1 data. Believe it was changed to `adm0_a3` but we should double check this. _Note:_ This is not a province synonym. We are using it for the `country_iso3` column data so that each province synonym has a corresponding 3 letter country code.
+- the column `iso3` doesn't exist in the updated / version 3 of ne_10m_admin1 data. Believe it was changed to `adm0_a3` but we should double check this. _Note:_ This is not a province synonym. We are using it to match with admin0 polygons.
 
 
 ## Template_For_Additional_Table_Name
