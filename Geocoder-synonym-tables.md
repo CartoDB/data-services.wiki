@@ -168,7 +168,7 @@ __notes:__
 
 - delete rows that share same name but differ in rank.
 - check other columns to see if they’re worth importing into table
-  - `abbrev` seems like a worthy candidate
+  - ~~`abbrev` seems like a worthy candidate~~
 - the column `iso3` doesn't exist in the updated / version 3 of ne_10m_admin1 data. Believe it was changed to `adm0_a3` but we should double check this. _Note:_ This is not a province synonym. We are using it to match with admin0 polygons.
 
 
