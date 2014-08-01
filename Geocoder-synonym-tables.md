@@ -152,7 +152,15 @@ FROM ne_admin1_v3
 
 ### Ranks
 
-__note:__
+| rank number | origin data                        | origin column | description    |
+|-------------|------------------------------------|---------------|----------------|
+| 0           | natural earth 10m states provinces | name          | literal name   |
+| 1           | natural earth 10m states provinces | name_alt      | alternate name |
+| 2           | natural earth 10m states provinces | abbrev        | abbreviation   |
+| 3           | natural earth 10m states provinces | postal        | postal code    |
+| 4           | natural earth 10m states provinces | gn_name       | ?              |
+
+__notes:__
 
 - The `adm1_code` column is being used as a primary key.
 
