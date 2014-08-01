@@ -120,21 +120,26 @@ __notes:__
 
 ```
 -- insert data from ne_admin_1 into admin1_synonyms
-INSERT INTO admin1_synonyms (name, rank, woe_id, country_iso3)
-    SELECT name, 0, woe_id, adm0_a3 
+INSERT INTO admin1_synonyms (name, rank, adm0_a3, adm1_code)
+    SELECT name, 0,  adm0_a3 adm1_code
     FROM ne_admin1_v3
 
 -- separate data from the name_alt column from ne_admin1_v3 using `|` as a delimiter and insert into admin1_synonyms as new rows with a rank=1
-INSERT INTO admin1_synonyms (name, rank, woe_id, country_iso3) 
+INSERT INTO admin1_synonyms (name, rank, adm0_a3, adm1_code) 
 SELECT 
     regexp_split_to_table(ne_admin1_v3.name_alt, E'\\|' ) AS name,
-    1, woe_id, adm0_a3
+    1, adm0_a3, adm1_code
 FROM
     ne_admin1_v3
-    
+
 -- add the country code column iso_3166_2 with a rank=999
-INSERT INTO admin1_synonyms(name, rank, woe_id, country_iso3)
-SELECT iso_3166_2, 999, woe_id, adm0_a3
+INSERT INTO admin1_synonyms(name, rank, adm0_a3, adm1_code )
+SELECT abbrev, 2, adm0_a3, adm1_code
+FROM ne_admin1_v3
+
+-- add the postal code
+INSERT INTO admin1_synonyms(name, rank, adm0_a3, adm1_code)
+SELECT postal, 3, adm0_a3, adm1_code
 FROM ne_admin1_v3
 ```
 
