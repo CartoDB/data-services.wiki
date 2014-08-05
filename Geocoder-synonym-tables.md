@@ -39,6 +39,24 @@ FROM ne_admin1_v3
 INSERT INTO admin1_synonyms(name, rank, adm0_a3, adm1_code)
 SELECT gn_name, 4, adm0_a3, adm1_code
 FROM ne_admin1_v3 
+
+-- remove all cases where name is NULL
+DELETE FROM admin1_synonyms WHERE name IS NULL;
+
+-- remove all cases where a name is duplicated with a higher rank
+DELETE FROM admin1_synonyms 
+    WHERE cartodb_id IN (
+        SELECT 
+            cartodb_id 
+        FROM 
+            admin1_synonyms a 
+        WHERE 
+            0 < (
+                SELECT count(*) 
+                FROM admin1_synonyms 
+                WHERE name_ = a.name_ 
+                  AND adm1_code = a.adm1_code 
+                  AND rank < a.rank));
 ```
 
 **name_** column is automatically filled by a [trigger on **name**](https://github.com/CartoDB/data-services/wiki/Indexes-and-triggers#triggers). You never need to fill any value into **name_** manually.
@@ -59,7 +77,6 @@ __notes:__
 
 ### To Do
 
-- delete rows that share same name but differ in rank.
 - check other columns to see if they’re worth importing into table
   - ~~`abbrev` seems like a worthy candidate~~
 - the column `iso3` doesn't exist in the updated / version 3 of ne_10m_admin1 data. Believe it was changed to `adm0_a3` but we should double check this. _Note:_ This is not a province synonym. We are using it to match with admin0 polygons.
