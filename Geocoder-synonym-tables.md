@@ -15,7 +15,7 @@ Documentation for the creation of the geocoder synonym tables.
 -- insert data from ne_admin_1 into admin1_synonyms
 INSERT INTO admin1_synonyms (name, rank, adm0_a3, adm1_code)
     SELECT name, 0,  adm0_a3, adm1_code
-    FROM ne_admin1_v3
+    FROM ne_admin1_v3;
 
 -- separate data from the name_alt column from ne_admin1_v3 using `|` as a delimiter and insert into admin1_synonyms as new rows with a rank=1
 INSERT INTO admin1_synonyms (name, rank, adm0_a3, adm1_code) 
@@ -23,22 +23,22 @@ SELECT
     regexp_split_to_table(ne_admin1_v3.name_alt, E'\\|' ) AS name,
     1, adm0_a3, adm1_code
 FROM
-    ne_admin1_v3
+    ne_admin1_v3;
 
 -- add the abbrev as a rank = 2
 INSERT INTO admin1_synonyms(name, rank, adm0_a3, adm1_code )
 SELECT abbrev, 2, adm0_a3, adm1_code
-FROM ne_admin1_v3
+FROM ne_admin1_v3;
 
 -- add the postal code as rank = 3
 INSERT INTO admin1_synonyms(name, rank, adm0_a3, adm1_code)
 SELECT postal, 3, adm0_a3, adm1_code
-FROM ne_admin1_v3
+FROM ne_admin1_v3;
 
 -- add gn_name as rank = 4
 INSERT INTO admin1_synonyms(name, rank, adm0_a3, adm1_code)
 SELECT gn_name, 4, adm0_a3, adm1_code
-FROM ne_admin1_v3 
+FROM ne_admin1_v3 ;
 
 -- remove all cases where name is NULL
 DELETE FROM admin1_synonyms WHERE name IS NULL;
