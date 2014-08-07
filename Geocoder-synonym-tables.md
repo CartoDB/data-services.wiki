@@ -12,6 +12,9 @@ Documentation for the creation of the geocoder synonym tables.
 ### Process
 
 ```
+-- clear all data from table
+DELETE FROM admin1_synonyms;
+
 -- insert data from ne_admin_1 into admin1_synonyms
 INSERT INTO admin1_synonyms (name, rank, adm0_a3, adm1_code)
     SELECT name, 0,  adm0_a3, adm1_code
@@ -45,7 +48,7 @@ INSERT INTO admin1_synonyms (name, rank, adm0_a3)
 SELECT
     name, 9, adm0_a3
 FROM
-    admin0_synonym_additions
+    admin0_synonym_additions;
 
 -- remove all cases where name is NULL
 DELETE FROM admin1_synonyms WHERE name IS NULL;
