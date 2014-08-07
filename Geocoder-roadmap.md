@@ -7,16 +7,16 @@
 ### Internal
 
 #### Improvements
-- [ ] Knowledge transfer of PlpgSQL between Rilla and Andrew
+- [x] Knowledge transfer of PlpgSQL between Rilla and Andrew
 - [ ] Fix and remaining bugs if identified
 - [ ] Be sure that the test suit works as expected
 - [ ] Identify priority stats to be collected
 - [ ] Create an endpoint to get stats on the service
 
 #### Enhancements
-- [ ] Optimize synonym lookup method used by PlpgSQL
-- [ ] Document the origin and metadata for all tables + synonyms
-- [ ] Develop method for tracking new synonyms added to geocoder
+- [x] Optimize synonym lookup method used by PlpgSQL
+- [x] Document the origin and metadata for all tables + synonyms
+- [x] Develop method for tracking new synonyms added to geocoder
 - [ ] Document the method for updating each datasource in the geocoder
 - [ ] Implement new design for the geocoder dialog to match decision tree
 - [ ] Advanced string parsing (e.g. 'New York, NY')
@@ -24,6 +24,7 @@
 ### Future
 - [ ] Research key-term auto geocoding of datasets (e.g. column 'iso3' pulls in iso3 polygons)
 - [ ] Research exposing geocoder via the API
+- [ ] Develop transliteration table so we can clean special characters in name lookups (see admin1, admin0 tickets)
 
 ### Henrick
 
