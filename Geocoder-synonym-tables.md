@@ -40,6 +40,13 @@ INSERT INTO admin1_synonyms(name, rank, adm0_a3, adm1_code)
 SELECT gn_name, 4, adm0_a3, adm1_code
 FROM ne_admin1_v3 ;
 
+-- insert admin1 synonym additions as name with a rank = 8
+INSERT INTO admin1_synonyms (name, rank, adm0_a3)
+SELECT
+    name, 9, adm0_a3
+FROM
+    admin0_synonym_additions
+
 -- remove all cases where name is NULL
 DELETE FROM admin1_synonyms WHERE name IS NULL;
 
