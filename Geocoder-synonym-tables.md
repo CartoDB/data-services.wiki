@@ -74,7 +74,7 @@ DELETE FROM admin1_synonyms
 __notes:__
 
 - The `adm1_code` column is being used as a primary key.
-
+	
 
 
 ## Template_For_Additional_Table_Name
