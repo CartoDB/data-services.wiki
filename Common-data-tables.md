@@ -1,4 +1,4 @@
-New 'common data' tables will be 'stored' in 'http://common-data.cartodb.com'. Follow the instructions below to know how to add new data:
+New 'common data' tables will be 'stored' in 'http://common-data.cartodb.com'. Follow the instructions below to start adding new data:
 
 1. Upload your data to common-data account.
 2. It will be created as PRIVATE, only PUBLIC tables will be showed in production, so don't worry.
