@@ -15,6 +15,6 @@ New 'common data' tables will be 'stored' in 'http://common-data.cartodb.com'. F
 
 ## Questions?
 
-# Do we use SQL API to import these data?
+### Do we use SQL API to import these data?
 No, we create a snapshot of each file and we store them in S3, preventing problems with our SQL API.
 So, each time a table is updated/added/removed, snapshot script is launched and it will generate/add/remove changed files. 
