@@ -18,8 +18,11 @@ New 'common data' tables will be 'stored' in 'http://common-data.cartodb.com'. F
 ### How does the snapshot task work?
 Avoiding future problems with our SQL API, @rochoa has created a task to generate a copy of all tables stored in 'common-data' account. It works:
 
-- It will be run at 6.00am GMT+1 every day, checking if a table has been changed/added/removed.
-- It will generate a table copy (exported as SHP, table_name.zip) *only if it has a tag applied*.
+- It will be run at 6.00am GMT+1 every day
+- It will regenerate/generate the asset based on the following rules:
+  - table has a tag
+  - table is private or table has changed since last generation
+- The asset will generated in SHP format, naming will be like table_name.zip
 - Once it is finished, If the table is PRIVATE, it will turn into PUBLIC.
 
  
