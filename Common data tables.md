@@ -16,7 +16,7 @@ New 'common data' tables will be 'stored' in 'http://common-data.cartodb.com'. F
 ## Questions?
 
 ### How does the snapshot task work?
-Avoiding future problems with our SQL API, @rochoa has created a task to generate a copy of all tables stored in 'common-data' account. It works:
+Avoiding future problems with our SQL API, [@rochoa](http://github.com/rochoa) has created a task to generate a copy of all tables stored in 'common-data' account. It works:
 
 - It will be run at 6.00am GMT+1 every day
 - It will regenerate/generate the asset based on the following rules:
