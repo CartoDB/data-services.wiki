@@ -13,6 +13,15 @@ https://s3.amazonaws.com/common-data.cartodb.net/administrative.png.
 7. You can [check the common data changes in the very same common-data account](https://common-data.cartodb.com/dashboard/common_data).
 
 ## Questions?
+### Why reported table size and number of rows is wrong?
+We use estimations based on pg_class.reltuples and pg_relation_size so we don't have to do query scans, it is way faster however the results are not always consistent and these numbers are as of the last VACUUM or ANALYZE on the table.
+#### How to fix it
+It's not possible to create a function that takes care of this since you cannot VACUUM cannot be executed from a function. So if you need to ***fix the number of rows or the table size*** you have to run:
+```sql
+VACUUM FULL table_name
+```
+CartoDB editor should use a POST request when doing a VACUUM query but when in doubt use API V1 just in case we are caching the request/query because we are not able to invalidate this kind of queries.
+
 ### Is there any check about categories or table names in meta_dataset table?
 There is a constraint in meta_category_id so it's not possible to add an invalid category. 
 ```sql
