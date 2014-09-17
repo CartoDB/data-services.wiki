@@ -22,6 +22,28 @@ VACUUM FULL table_name
 ```
 CartoDB editor should use a POST request when doing a VACUUM query but when in doubt use API V1 just in case we are caching the request/query because we are not able to invalidate this kind of queries.
 
+#### Script to run `VACUUM FULL` in all common data tables/datasets
+```sh
+#!/bin/sh
+API_KEY=COMMON_DATA_USER_API_KEY
+CSV_FILENAME=/tmp/cdb_common_datasets.csv
+curl -s "https://common-data.cartodb.com/api/v1/sql?api_key=${API_KEY}&q=select%20tabname%20from%20meta_dataset&format=csv" > ${CSV_FILENAME}
+
+CSV_LINES_NUMBER=`cat ${CSV_FILENAME} | wc -l`
+DATASETS_NUMBER=`echo "${CSV_LINES_NUMBER} - 1" | bc`
+
+for tablename in `tail -n ${DATASETS_NUMBER} ${CSV_FILENAME}`;
+do
+    DATASET=`echo ${tablename} | sed 's/\r//'`
+    QUERY="VACUUM%20FULL%20${DATASET}"
+    VACUUM_URL="https://common-data.cartodb.com/api/v1/sql?api_key=${API_KEY}&q=${QUERY}"
+
+    RESPONSE=`curl -s ${VACUUM_URL}`
+    echo "${DATASET}: ${RESPONSE}"
+done
+
+```
+
 ### Is there any check about categories or table names in meta_dataset table?
 There is a constraint in meta_category_id so it's not possible to add an invalid category. 
 ```sql
