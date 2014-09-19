@@ -192,7 +192,7 @@
 
 **Table name**: ne_10m_railroads
 
-**Sync table**: `true`
+**Sync table**: `false` (File is truncated in GitHub. Sync disabled to avoid errors)
 
 #### Roads
 **Description**: Roads in the world.
