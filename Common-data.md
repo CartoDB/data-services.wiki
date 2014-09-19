@@ -150,6 +150,17 @@
 
 **Sync table**: `true`
 
+#### USA airports
+**Description**: All the airports in the United States.
+
+**Source**: [National Atlas](http://http://nationalatlas.gov/)
+
+**License**:
+
+**Table name**: usa_airports
+
+**Sync table**: `false`
+
 #### Timezones
 **Description**: Includes 24+ timezones with local offsets.
 
@@ -171,6 +182,28 @@
 **Table name**: nyc_subway_entrance
 
 **Sync table**: `false`
+
+#### Railroads
+**Description**: Railroads in the world.
+
+**Source**: [Natural Earth Data](http://naturalearthdata.com)
+
+**License**:
+
+**Table name**: ne_10m_railroads
+
+**Sync table**: `true`
+
+#### Roads
+**Description**: Roads in the world.
+
+**Source**: [Natural Earth Data](http://naturalearthdata.com)
+
+**License**:
+
+**Table name**: ne_10m_roads
+
+**Sync table**: `true`
 
 ***
 
