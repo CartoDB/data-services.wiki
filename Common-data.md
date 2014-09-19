@@ -1,4 +1,7 @@
 ## List of datasets in Common Data
+
+***
+
 ### Physical datasets
 #### World rivers
 **Description**: Most of the world rivers.
@@ -99,6 +102,8 @@
 
 **Sync table**: `true`
 
+***
+
 ### Cultural datasets
 
 #### Urban areas
@@ -167,6 +172,7 @@
 
 **Sync table**: `false`
 
+***
 
 ### Administrative regions
 #### World borders
@@ -257,6 +263,7 @@
 
 **Sync table**: `false` 
 
+***
 
 ### Building footprints
 #### Bronx
