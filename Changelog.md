@@ -1,1 +1,1 @@
-* *13/10/2014*: Sample text
+>>> NEWS.md
