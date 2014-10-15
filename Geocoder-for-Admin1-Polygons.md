@@ -1,3 +1,5 @@
+**Deprecated. See https://github.com/CartoDB/data-services/tree/master/geocoder/admin1 instead**
+
 ## Text array, country array
 
 #### Usage
