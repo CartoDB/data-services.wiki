@@ -1,46 +1,9 @@
-### Nokia
 
-#### Cache
-- [ ] Cache review
-- [ ] Fix cache to not save duplicate values
-
-### Internal
-
-#### Improvements
-- [x] Knowledge transfer of PlpgSQL between Rilla and Andrew
-- [ ] Fix and remaining bugs if identified
-- [ ] Be sure that the test suit works as expected
-- [ ] Identify priority stats to be collected
-- [ ] Create an endpoint to get stats on the service
-
-#### Enhancements
-- [x] Optimize synonym lookup method used by PlpgSQL
-- [x] Document the origin and metadata for all tables + synonyms
-- [x] Develop method for tracking new synonyms added to geocoder
-- [ ] Document the method for updating each datasource in the geocoder
-- [ ] Implement new design for the geocoder dialog to match decision tree
+- [ ] Deprecate any test_ methods still called by the Rails app
+- [ ] Develop transliteration table (or better regex) so we can clean special characters in name lookups (see admin1, admin0 tickets)
+- [ ] Deprecate all wiki pages. Endpoint info in Readme.md, methods in SQL, data in Data
+- [ ] Create staging geocoding server
+- [ ] Create "make" files or utility app
+- [ ] Create test coverage for each geocoder
+- [ ] Create S3 source file storage
 - [ ] Advanced string parsing (e.g. 'New York, NY')
-
-### Future
-- [ ] Research key-term auto geocoding of datasets (e.g. column 'iso3' pulls in iso3 polygons)
-- [ ] Research exposing geocoder via the API
-- [ ] Develop transliteration table so we can clean special characters in name lookups (see admin1, admin0 tickets)
-
-### Henrick
-
-- [ ] Look through existing implementation, including Wiki and account
-- [ ] Help document which tables are used for which category of geocoding (some geocoders use duplicate tables)
-- [ ] Help document which datasets (external) have been used to create each table
-- [ ] Define a protocol for updating tables (update or add new data) and recording those changes
-
-##### Heuristics improvements
-
-- [ ] Document current heuristics used. We can do this together over a skype meeting (1hr)
-- [ ] Look at improving existing heuristics to enhance geocoder hit rate
-- [ ] Define future improvements that can/should be made
-
-##### OpenAdmin
-
-- [ ] Work with Andrew to dig into OpenAdmin data
-- [ ] Think of which data in OpenAdmin we can make available as maps for OpenAdmin website
-- [ ] Identify which data in OpenAdmin can supplement geocoder
