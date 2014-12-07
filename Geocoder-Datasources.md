@@ -22,7 +22,7 @@ __Note:__ Table name is being changed to ne_admin1_v3
 
 | Coverage           | Geometry Type | Source | Original Source URL | Date Created | Date Modified | Modified By | Meta Data Wiki |
 |--------------------|---------------|--------|---------------------|--------------|---------------|-------------|----------------|
-|Gobal                    |Polygon               |Quattro Shapes admin1       |http://static.quattroshapes.com/qs_adm1.zip                     |              |               |             |                |
+|Global                    |Polygon               |Quattro Shapes admin1       |http://static.quattroshapes.com/qs_adm1.zip                     |              |               |             |                |
 | Global | Polygon | Quattro Shapes admin1 regions | http://static.quattroshapes.com/qs_adm1_region.zip | | | | |
 |Global | Polygon | Natural Earth Data admin1 states provinces | http://www.naturalearthdata.com/http//www.naturalearthdata.com/download/10m/cultural/ne_10m_admin_1_states_provinces.zip | | | | |
 
