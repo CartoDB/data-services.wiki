@@ -348,3 +348,14 @@ Volatility          | immutable
   RETURN;
 END
 ```
+## Return type geocode_admin_country_v1
+```
+# \d geocode_admin_country_v1
+Composite type "public.geocode_admin_country_v1"
+ Column  |   Type   | Modifiers 
+---------+----------+-----------
+ q       | text     | 
+ c       | text     | 
+ geom    | geometry | 
+ success | boolean  | 
+```
