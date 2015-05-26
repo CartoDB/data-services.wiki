@@ -6,11 +6,15 @@ There are a couple of tables in common-data account: [meta_dataset](https://comm
 1. Upload your data to common-data account. It will be created as *PRIVATE*.
 2. Publishing new common-data tables requires to add new rows to `meta_dataset` with the `name`, `description`, `source`, `license`, `meta_category_id ` and the `tabname`. `tabname` is the table name you uploaded in step 1.
   * `meta_category_id` must exist in meta_category table, if you want to add/remove/edit a category you can do it in that table.
-5. Make the table PUBLIC so it's accesible for everybody.
+5. Make the table PUBLIC so it's accessible for everybody.
 6. If you create a new category, don't forget the category image. As you can check in the meta_category table, exists an image_url column. You have to upload it in our S3 servers, if you need the credentials, ask for them :).
 An example of category image:
 https://s3.amazonaws.com/common-data.cartodb.net/administrative.png.
 7. You can [check the common data changes in the very same common-data account](https://common-data.cartodb.com/dashboard/common_data).
+
+### Format standards
+* Table description *must* end with a point. `Geometries for building footprints.`
+* tab_name should be self descriptive. `melbourne_footprints` instead of `buildings`
 
 ## Questions?
 ### Why reported table size and number of rows is wrong?
