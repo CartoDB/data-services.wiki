@@ -10,7 +10,12 @@ There are a couple of tables in common-data account: [meta_dataset](https://comm
 6. If you create a new category, don't forget the category image. As you can check in the meta_category table, exists an image_url column. You have to upload it in our S3 servers, if you need the credentials, ask for them :).
 An example of category image:
 https://s3.amazonaws.com/common-data.cartodb.net/administrative.png.
-7. You can [check the common data changes in the very same common-data account](https://common-data.cartodb.com/dashboard/common_data).
+7. You can check the common data changes in [the following request](https://common-data.cartodb.com/api/v1/sql?q=SELECT%0A%20%20name,%0A%20%20tabname,%0A%20%20description,%0A%20%20source,%0A%20%20license,%0A%20%20geometry_types,%0A%20%20rows,%0A%20%20size,%0A%20%20created_at,%0A%20%20updated_at,%0A%20%20category,%0A%20%20image_url%0AFROM%20CDB_CommonDataCatalog();%0A) (it should NOT return an error):
+
+````
+https://common-data.cartodb.com/api/v1/sql?q=SELECT%0A%20%20name,%0A%20%20tabname,%0A%20%20description,%0A%20%20source,%0A%20%20license,%0A%20%20geometry_types,%0A%20%20rows,%0A%20%20size,%0A%20%20created_at,%0A%20%20updated_at,%0A%20%20category,%0A%20%20image_url%0AFROM%20CDB_CommonDataCatalog();%0A
+
+```.
 
 ### Format standards
 * Table description *must* end with a point. `Geometries for building footprints.`
