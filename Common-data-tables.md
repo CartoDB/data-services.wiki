@@ -15,7 +15,7 @@ https://s3.amazonaws.com/common-data.cartodb.net/administrative.png.
 ````
 https://common-data.cartodb.com/api/v1/sql?q=SELECT%0A%20%20name,%0A%20%20tabname,%0A%20%20description,%0A%20%20source,%0A%20%20license,%0A%20%20geometry_types,%0A%20%20rows,%0A%20%20size,%0A%20%20created_at,%0A%20%20updated_at,%0A%20%20category,%0A%20%20image_url%0AFROM%20CDB_CommonDataCatalog();%0A
 
-```.
+```
 
 ### Format standards
 * Table description *must* end with a point. `Geometries for building footprints.`
