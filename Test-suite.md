@@ -13,5 +13,5 @@ The scope of this test library is to:
 
 ## Credits
 
-The script used in this test suite has been obtained from the [tests of the CartoDB PostgreSQL repository](https://github.com/CartoDB/cartodb-postgresql/blob/master/test/organization/test.sh).
+The script used in this test suite has been obtained from the [tests of the CartoDB PostgreSQL repository](https://github.com/CartoDB/cartodb-postgresql/blob/master/test/organization/test.sh) and adapted conveniently.
 
