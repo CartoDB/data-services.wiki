@@ -2,7 +2,7 @@
 
 ## Description
 
-The suite of tests available under geocoder/test/test.sh needs to be run directly in the database that includes the data and functions to be tested.
+The suite of tests available under `geocoder/test/test.sh` needs to be run directly in the database that includes the data and functions to be tested.
 
 ## Scope of the test suite
 
