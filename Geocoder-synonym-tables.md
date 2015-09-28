@@ -1,3 +1,6 @@
+**Deprecated, please, check https://github.com/CartoDB/data-services/tree/master/geocoder instead**
+
+
 Geocoder Synonym Tables
 =======================
 Documentation for the creation of the geocoder synonym tables.
