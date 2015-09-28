@@ -1,21 +1,9 @@
+
+**Deprecated, please, check https://github.com/CartoDB/data-services/tree/master/ instead**
+
+
 New 'common data' tables will be 'stored' in 'http://common-data.cartodb.com'.
 
-There are a couple of tables in common-data account: [meta_dataset](https://common-data.cartodb.com/tables/meta_dataset) and [meta_category](https://common-data.cartodb.com/tables/meta_category) that store the public tables and categories information about the common-data public datasets.
-
-## How to add a new common-data dataset
-1. Upload your data to common-data account. It will be created as *PRIVATE*.
-2. Publishing new common-data tables requires to add new rows to `meta_dataset` with the `name`, `description`, `source`, `license`, `meta_category_id ` and the `tabname`. `tabname` is the table name you uploaded in step 1.
-  * `meta_category_id` must exist in meta_category table, if you want to add/remove/edit a category you can do it in that table.
-5. Make the table PUBLIC so it's accessible for everybody.
-6. If you create a new category, don't forget the category image. As you can check in the meta_category table, exists an image_url column. You have to upload it in our S3 servers, if you need the credentials, ask for them :).
-An example of category image:
-https://s3.amazonaws.com/common-data.cartodb.net/administrative.png.
-7. You can check the common data changes in [the following request](https://common-data.cartodb.com/api/v1/sql?q=SELECT%0A%20%20name,%0A%20%20tabname,%0A%20%20description,%0A%20%20source,%0A%20%20license,%0A%20%20geometry_types,%0A%20%20rows,%0A%20%20size,%0A%20%20created_at,%0A%20%20updated_at,%0A%20%20category,%0A%20%20image_url%0AFROM%20CDB_CommonDataCatalog();%0A) (it should NOT return an error):
-
-````
-https://common-data.cartodb.com/api/v1/sql?q=SELECT%0A%20%20name,%0A%20%20tabname,%0A%20%20description,%0A%20%20source,%0A%20%20license,%0A%20%20geometry_types,%0A%20%20rows,%0A%20%20size,%0A%20%20created_at,%0A%20%20updated_at,%0A%20%20category,%0A%20%20image_url%0AFROM%20CDB_CommonDataCatalog();%0A
-
-```
 
 ### Format standards
 * Table description *must* end with a point. `Geometries for building footprints.`
