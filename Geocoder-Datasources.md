@@ -1,6 +1,6 @@
 ## Admin0 (Countries)
 ### Polygons
-__Note:__ Table name is being changed to ne_admin1_v3 
+__Note:__ Table name is being changed to ne_admin0_v3 
 
 
 | Coverage        | Geometry Type | Source             | Original Source URL                                                                                               | Date Created | Date Modified | Modified By | Meta Data Wiki |
