@@ -1,11 +1,9 @@
 - [ ] Deprecate any test_ methods still called by the Rails app.
-- [ ] Deprecate all wiki pages. Endpoint info in Readme.md, methods in SQL, data in Data.
+- [X] Deprecate all wiki pages. Endpoint info in Readme.md, methods in SQL, data in Data.
     - Move namedplaces to repo
 - [ ] Create "make" files or utility app
 - [ ] Create S3 source file storage
-- [ ] Create staging geocoding server
-    - This task requires the previous steps.
 - [ ] Develop transliteration table (or better regex) so we can clean special characters in name lookups (see admin1, admin0 tickets)
     - Fuzzy?
-- [ ] Create test coverage for each geocoder
+- [X] Create test coverage for each geocoder
 - [ ] Advanced string parsing (e.g. 'New York, NY')
